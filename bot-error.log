@@ -1,0 +1,45 @@
+2026-12-29 14:17:40,733 - __main__ - INFO - Ma'lumotlar bazasi initsializatsiyasi...
+2026-12-29 14:17:40,754 - __main__ - INFO - Scheduler (Taymer) ishga tushirilmoqda...
+2026-12-29 14:17:40,755 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-29 14:17:40,756 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-29 14:17:40,757 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-29 14:17:40,758 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-29 14:17:40,758 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-29 14:17:40,759 - apscheduler.scheduler - INFO - Added job "check_schedule_reminders" to job store "default"
+2026-12-29 14:17:40,760 - apscheduler.scheduler - INFO - Added job "check_teacher_after_class_reminders" to job store "default"
+2026-12-29 14:17:40,760 - apscheduler.scheduler - INFO - Added job "send_daily_report" to job store "default"
+2026-12-29 14:17:40,760 - apscheduler.scheduler - INFO - Added job "send_evening_schedule_reminders" to job store "default"
+2026-12-29 14:17:40,760 - apscheduler.scheduler - INFO - Added job "setup_scheduler.<locals>.heartbeat" to job store "default"
+2026-12-29 14:17:40,760 - apscheduler.scheduler - INFO - Scheduler started
+2026-12-29 14:17:40,761 - __main__ - INFO - Bot ishga tushdi! \U0001f7e2
+2026-12-29 14:17:41,150 - aiogram.dispatcher - INFO - Start polling
+2026-12-29 14:17:41,279 - aiogram.dispatcher - INFO - Run polling for bot @schools_report_bot id=8772645309 - 'SchoolReport'
+2026-12-29 14:18:40,764 - apscheduler.executors.default - INFO - Running job "check_schedule_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:19:40 +05)" (scheduled at 2026-12-29 14:18:40.755689+05:00)
+2026-12-29 14:18:40,767 - apscheduler.executors.default - INFO - Job "check_schedule_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:19:40 +05)" executed successfully
+2026-12-29 14:18:40,768 - apscheduler.executors.default - INFO - Running job "check_teacher_after_class_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:19:40 +05)" (scheduled at 2026-12-29 14:18:40.756273+05:00)
+2026-12-29 14:18:40,769 - apscheduler.executors.default - INFO - Job "check_teacher_after_class_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:19:40 +05)" executed successfully
+2026-12-29 14:18:45,535 - aiogram.event - INFO - Update id=724903930 is handled. Duration 469 ms by bot id=8772645309
+2026-12-29 14:18:56,527 - aiogram.event - INFO - Update id=724903931 is handled. Duration 188 ms by bot id=8772645309
+2026-12-29 14:19:01,047 - aiogram.event - INFO - Update id=724903932 is handled. Duration 186 ms by bot id=8772645309
+2026-12-29 14:19:02,792 - aiogram.event - INFO - Update id=724903933 is handled. Duration 171 ms by bot id=8772645309
+2026-12-29 14:19:04,893 - aiogram.event - INFO - Update id=724903934 is handled. Duration 343 ms by bot id=8772645309
+2026-12-29 14:19:14,999 - aiogram.event - INFO - Update id=724903935 is handled. Duration 188 ms by bot id=8772645309
+2026-12-29 14:19:18,031 - aiogram.event - INFO - Update id=724903936 is handled. Duration 281 ms by bot id=8772645309
+2026-12-29 14:19:32,033 - aiogram.event - INFO - Update id=724903937 is handled. Duration 172 ms by bot id=8772645309
+2026-12-29 14:19:34,697 - aiogram.event - INFO - Update id=724903938 is handled. Duration 359 ms by bot id=8772645309
+2026-12-29 14:19:40,772 - apscheduler.executors.default - INFO - Running job "check_schedule_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:20:40 +05)" (scheduled at 2026-12-29 14:19:40.755689+05:00)
+2026-12-29 14:19:40,787 - apscheduler.executors.default - INFO - Job "check_schedule_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:20:40 +05)" executed successfully
+2026-12-29 14:19:40,788 - apscheduler.executors.default - INFO - Running job "check_teacher_after_class_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:20:40 +05)" (scheduled at 2026-12-29 14:19:40.756273+05:00)
+2026-12-29 14:19:40,789 - apscheduler.executors.default - INFO - Job "check_teacher_after_class_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:20:40 +05)" executed successfully
+2026-12-29 14:19:44,276 - aiogram.event - INFO - Update id=724903939 is handled. Duration 188 ms by bot id=8772645309
+2026-12-29 14:19:48,398 - aiogram.event - INFO - Update id=724903940 is handled. Duration 188 ms by bot id=8772645309
+2026-12-29 14:19:53,936 - aiogram.event - INFO - Update id=724903941 is handled. Duration 327 ms by bot id=8772645309
+2026-12-29 14:20:15,264 - aiogram.event - INFO - Update id=724903942 is handled. Duration 389 ms by bot id=8772645309
+2026-12-29 14:20:31,726 - aiogram.event - INFO - Update id=724903943 is handled. Duration 438 ms by bot id=8772645309
+2026-12-29 14:20:40,758 - apscheduler.executors.default - INFO - Running job "check_schedule_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:21:40 +05)" (scheduled at 2026-12-29 14:20:40.755689+05:00)
+2026-12-29 14:20:40,772 - apscheduler.executors.default - INFO - Job "check_schedule_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:21:40 +05)" executed successfully
+2026-12-29 14:20:40,773 - apscheduler.executors.default - INFO - Running job "check_teacher_after_class_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:21:40 +05)" (scheduled at 2026-12-29 14:20:40.756273+05:00)
+2026-12-29 14:20:40,776 - apscheduler.executors.default - INFO - Job "check_teacher_after_class_reminders (trigger: interval[0:01:00], next run at: 2026-12-29 14:21:40 +05)" executed successfully
+2026-12-29 14:20:40,777 - apscheduler.executors.default - INFO - Running job "setup_scheduler.<locals>.heartbeat (trigger: interval[0:03:00], next run at: 2026-12-29 14:23:40 +05)" (scheduled at 2026-12-29 14:20:40.758835+05:00)
+2026-12-29 14:20:40,777 - __main__ - INFO - \U0001f493 Bot faol | 14:20:40 | Scheduler ishlayapti
+2026-12-29 14:20:40,777 - apscheduler.executors.default - INFO - Job "setup_scheduler.<locals>.heartbeat (trigger: interval[0:03:00], next run at: 2026-12-29 14:23:40 +05)" executed successfully

@@ -1,0 +1,17 @@
+[Unit]
+Description=School Monitoring Telegram Bot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=bot
+WorkingDirectory=/opt/schools-main
+EnvironmentFile=/opt/schools-main/.env
+ExecStart=/opt/schools-main/.venv/bin/python /opt/schools-main/main.py
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target
